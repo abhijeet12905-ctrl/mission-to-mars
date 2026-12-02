@@ -5,6 +5,8 @@
 
 **Live:** https://mission-to-mars-abhijeet.vercel.app
 
+[![Mission to Mars: the opening screen, with Earth hanging in space](docs/screenshot.webp)](https://mission-to-mars-abhijeet.vercel.app)
+
 *"You don't aim at Mars. You aim at where Mars will be."*
 
 ---
@@ -39,3 +41,7 @@ It's a single self-contained `index.html`, with fonts and code built in. Clone t
 ## Credits
 
 **Mission architect: [Abhijeet Prasad](https://github.com/abhijeet12905-ctrl)**
+
+## License
+
+[MIT](LICENSE) © 2026 Abhijeet Prasad
